@@ -1,0 +1,14 @@
+• Different types of functions: with/without parameters, with/without return values.
+
+
+1) Function with parameter and with return type.
+It takes input and return value.
+
+2) Function with parameter and without return type.
+It takes input but does not return value. We have to print.
+
+3) Function without parameter and with return type.
+It does not take any input but return value.
+
+4) Function without parameter and without return type.
+It does not take any input also does not return values.

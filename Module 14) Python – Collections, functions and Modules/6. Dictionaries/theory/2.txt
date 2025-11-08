@@ -1,0 +1,38 @@
+• Accessing, adding, updating, and deleting dictionary elements.
+
+---creating dictionary
+person = {
+    "name": "ayush",
+    "age": 25,
+    "city": "vidhya nagar"
+}
+
+---Accessing:
+print(person["name"])   output : ayush
+print(person["age"])    output  : 25
+
+
+---adding
+person["gender"] = "male"
+print(person)
+
+output:
+{'name': 'ayush', 'age': 25, 'city': 'vidhya nagar', 'gender': 'male'}
+
+---Updating:
+person["age"] = 26
+print(person["age"])  
+
+Output: 26
+
+
+---Deleting:
+
+Remove specific key
+del person["city"]
+
+use pop()
+person.pop("age")
+
+# Clear all
+person.clear()

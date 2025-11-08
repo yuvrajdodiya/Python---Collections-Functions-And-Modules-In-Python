@@ -1,0 +1,20 @@
+• Iterating over a dictionary using loops.
+
+
+    A dictionary in Python is a collection of key–value pairs. like this 
+    
+        student = {"name": "aryan", "age": 20, "grade": "A"}
+dictionary using loops:
+    you can using loop you access its key–value pairs both 
+
+   
+student = {
+    "name": "yuvraj","age": 20,"grade": "A"
+}
+
+print("\nKeys and Values:")
+for key, value in student.items():
+    print(key, ":", value)
+
+
+

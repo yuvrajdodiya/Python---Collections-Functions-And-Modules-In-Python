@@ -1,0 +1,16 @@
+• Merging two lists into a dictionary using loops or zip().
+
+    you create dictionary to combin to list
+    one list for key
+    one list for pair
+    
+keys = ["name", "age", "city"]
+values = ["yuvraj", 25, "Delhi"]
+
+
+result = {}
+
+for i in range(len(keys)):
+    result[keys[i]] = values[i]
+
+print("Merged dictionary:", result)

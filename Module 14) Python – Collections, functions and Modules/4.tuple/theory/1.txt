@@ -1,0 +1,6 @@
+• Introduction to tuples, immutability
+        A tuples is collection datatype in python and similer to list,
+         tuples is immutable means we can not change value.
+
+        tuples ko ham (). me likh sakte he 
+        

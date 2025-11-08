@@ -1,0 +1,17 @@
+• Standard library modules: math, random.
+
+Math:
+With use of math module we can do mathematical operations.
+Math.sqrt()
+Math.ceil()
+Math.floor()
+Math.sin()
+Math.cos()
+Mat.pi()
+
+
+Random:
+With use of random we can create random number or choice.
+Random.randint(1,100)
+L1 = [1,2,3,4,5,6]
+Random.choice(L1)

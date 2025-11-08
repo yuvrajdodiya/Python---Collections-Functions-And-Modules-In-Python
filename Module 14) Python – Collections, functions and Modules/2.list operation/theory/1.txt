@@ -1,0 +1,25 @@
+• Common list operations: concatenation, repetition, membership
+
+concatenation ) : concat two list using "+" operator 
+
+list1  = [1,2,3,4,5,6]
+list2 = [7,8,9,10,11,12]
+
+list  = list1 + list2
+print(list)
+
+
+
+repetition ) : repetition two list using * operator
+
+    Repeating a list multiple times using (*) Operator.
+
+membership ):it means data element is member of list or not. Using “in” membership operator
+
+list = [1,2,3,4,5]
+If 2 in list:
+Print(True)
+
+
+
+        

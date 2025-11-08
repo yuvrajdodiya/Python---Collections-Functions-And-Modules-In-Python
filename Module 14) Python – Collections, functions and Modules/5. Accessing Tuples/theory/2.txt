@@ -1,0 +1,7 @@
+• Slicing a tuple to access ranges of elements.
+
+use of slicing we can extract a specific portion of tuple.
+
+T1 = (1,2,3,4,5,6,7)
+Print(t1[::-1]) output:  7,6,5,4,3,2,1
+Print(t1[1:5]) output:  2,3,4,5

@@ -1,0 +1,8 @@
+• Anonymous functions (lambda functions)
+
+lambda function are sort function. and isme any number argument ko one expression me likhte he.
+
+syntex
+lambda argument : expression
+
+

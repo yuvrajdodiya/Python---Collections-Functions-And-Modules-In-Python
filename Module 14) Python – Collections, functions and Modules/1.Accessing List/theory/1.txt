@@ -1,0 +1,8 @@
+• Understanding how to create and access elements in a list.
+
+        - A list like a box  where you can keep a collection of items.
+        you can change the items in a list.
+
+        - In python you create list with square brackets [].
+        list1 = []
+

@@ -1,0 +1,10 @@
+• Introduction to Python modules and importing modules.
+
+Modules are files containing python code , function , class , variable.
+
+Two types of module:
+1) Built-in module. (standard module)
+2) 3rd party module.
+
+We can user module in our code using import keyword.
+Syntax = import module_name

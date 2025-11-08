@@ -1,0 +1,10 @@
+• Creating and accessing elements in a tuple.
+
+    For creating tuple, tuple ko ham parentheses "()" me likh sakte he.
+
+creating tuple :
+
+example:
+tuple1 = ("apple", "banana", "cherry")
+print(tuple1)
+

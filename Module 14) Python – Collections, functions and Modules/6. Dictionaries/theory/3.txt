@@ -1,0 +1,10 @@
+Dictionary methods like keys(), values(), and items().
+
+Keys():
+With use of keys function we can iterate keys of dictionary using for loop.
+
+Values():
+With use of values function we can iterate values of dictionary using for loop.
+
+Items():
+With use of items function we can iterate keys and values of dictionary using for loop.

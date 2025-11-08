@@ -1,0 +1,15 @@
+• Defining functions in Python.
+
+    Function is a block of code it run only when its is called.
+    It is define by "def" keyword.
+
+Two types of function:
+    1) Built-in function.
+    2) User define function
+
+
+Four categories of function:
+    1) Function with parameter and with return type.
+    2) Function with parameter and without return type.
+    3) Function without parameter and with return type.
+    4) Function without parameter and without return type.

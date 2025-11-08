@@ -1,0 +1,8 @@
+• Understanding list methods like append(), insert(), remove(), pop().
+
+
+list mathods : 
+append() : add an element to the end of the list 
+insert() : add element specific position to the list
+remove() : : Remove the first element  value in list
+pop() : remove and return element to specific position in list  

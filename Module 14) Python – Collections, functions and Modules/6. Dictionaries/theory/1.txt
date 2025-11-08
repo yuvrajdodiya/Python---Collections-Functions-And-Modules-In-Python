@@ -1,0 +1,6 @@
+• Introduction to dictionaries: key-value pairs.
+
+- dictionary is most power full consept in python and collection datatype.
+- dictionary is collection of key and value pairs.
+- it represent by {} brackets. It contain key and value in pair.
+
